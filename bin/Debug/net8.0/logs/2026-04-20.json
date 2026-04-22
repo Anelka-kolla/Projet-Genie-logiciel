@@ -1,0 +1,1058 @@
+[
+  {
+    "Timestamp": "2026-04-20T14:25:13.1681754+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\SAUV1\\Anelka MAPA KOLLA..pdf",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Anelka MAPA KOLLA..pdf",
+    "FileSize": 81237,
+    "TransferTimeMs": 3
+  },
+  {
+    "Timestamp": "2026-04-20T14:25:13.2121161+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\SAUV1\\InventaireCellflex.xlsx",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\InventaireCellflex.xlsx",
+    "FileSize": 13280,
+    "TransferTimeMs": 3
+  },
+  {
+    "Timestamp": "2026-04-20T14:25:13.2207116+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\SAUV1\\\uD83C\uDF1F Explication simple du projet.docx",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\\uD83C\uDF1F Explication simple du projet.docx",
+    "FileSize": 17329,
+    "TransferTimeMs": 3
+  },
+  {
+    "Timestamp": "2026-04-20T23:06:34.9764395+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Apprenez \u00E0 programmer en Python - \u00E9dition 2 (Vincent Le Goff) (Z-Library).pdf",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Apprenez \u00E0 programmer en Python - \u00E9dition 2 (Vincent Le Goff) (Z-Library).pdf",
+    "FileSize": 4653964,
+    "TransferTimeMs": 7
+  },
+  {
+    "Timestamp": "2026-04-20T23:06:35.0092936+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\INTRODUCTION AU LANGAGE PYTHON.pdf",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\INTRODUCTION AU LANGAGE PYTHON.pdf",
+    "FileSize": 336863,
+    "TransferTimeMs": 2
+  },
+  {
+    "Timestamp": "2026-04-20T23:06:35.0126894+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Langage PYTHON.pdf",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Langage PYTHON.pdf",
+    "FileSize": 656001,
+    "TransferTimeMs": 2
+  },
+  {
+    "Timestamp": "2026-04-20T23:06:35.0162141+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\PYTHON TP 1.pdf",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\PYTHON TP 1.pdf",
+    "FileSize": 104246,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-20T23:06:35.0201392+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\PYTHON TP 2.pdf",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\PYTHON TP 2.pdf",
+    "FileSize": 100092,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-20T23:06:35.023554+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\SECTION A.docx",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\SECTION A.docx",
+    "FileSize": 20880,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-20T23:06:35.0269958+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\TP FINAL.pdf",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\TP FINAL.pdf",
+    "FileSize": 155748,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-20T23:06:35.0303274+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\TP FONCTION.pdf",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\TP FONCTION.pdf",
+    "FileSize": 118214,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-20T23:06:35.0345018+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Python\\2024 2.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\2024 2.py",
+    "FileSize": 367,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-20T23:06:35.0377141+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Python\\2024.3.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\2024.3.py",
+    "FileSize": 420,
+    "TransferTimeMs": 0
+  },
+  {
+    "Timestamp": "2026-04-20T23:06:35.04117+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Python\\2025.1.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\2025.1.py",
+    "FileSize": 1111,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-20T23:06:35.0441846+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Python\\2025.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\2025.py",
+    "FileSize": 734,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-20T23:06:35.0467885+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Python\\biscuit.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\biscuit.py",
+    "FileSize": 101,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-20T23:06:35.0494046+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Python\\cami.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\cami.py",
+    "FileSize": 385,
+    "TransferTimeMs": 0
+  },
+  {
+    "Timestamp": "2026-04-20T23:06:35.0515431+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Python\\coller.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\coller.py",
+    "FileSize": 215,
+    "TransferTimeMs": 0
+  },
+  {
+    "Timestamp": "2026-04-20T23:06:35.0537933+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Python\\exo1.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\exo1.py",
+    "FileSize": 97,
+    "TransferTimeMs": 0
+  },
+  {
+    "Timestamp": "2026-04-20T23:06:35.0564729+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Python\\exo2.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\exo2.py",
+    "FileSize": 69,
+    "TransferTimeMs": 0
+  },
+  {
+    "Timestamp": "2026-04-20T23:06:35.0590913+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Python\\exo3.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\exo3.py",
+    "FileSize": 251,
+    "TransferTimeMs": 0
+  },
+  {
+    "Timestamp": "2026-04-20T23:06:35.0616789+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Python\\exo4.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\exo4.py",
+    "FileSize": 180,
+    "TransferTimeMs": 0
+  },
+  {
+    "Timestamp": "2026-04-20T23:06:35.0643154+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Python\\hey.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\hey.py",
+    "FileSize": 379,
+    "TransferTimeMs": 0
+  },
+  {
+    "Timestamp": "2026-04-20T23:06:35.0670577+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Python\\holla.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\holla.py",
+    "FileSize": 1297,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-20T23:06:35.0812262+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Python\\IDLE (Python 3.9 64-bit).lnk",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\IDLE (Python 3.9 64-bit).lnk",
+    "FileSize": 2697,
+    "TransferTimeMs": 12
+  },
+  {
+    "Timestamp": "2026-04-20T23:06:35.083043+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Python\\jour.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\jour.py",
+    "FileSize": 130,
+    "TransferTimeMs": 0
+  },
+  {
+    "Timestamp": "2026-04-20T23:06:35.0852575+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Python\\kid.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\kid.py",
+    "FileSize": 205,
+    "TransferTimeMs": 0
+  },
+  {
+    "Timestamp": "2026-04-20T23:06:35.0870211+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Python\\mois.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\mois.py",
+    "FileSize": 411,
+    "TransferTimeMs": 0
+  },
+  {
+    "Timestamp": "2026-04-20T23:06:35.0888367+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Python\\projet 2024.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\projet 2024.py",
+    "FileSize": 1150,
+    "TransferTimeMs": 0
+  },
+  {
+    "Timestamp": "2026-04-20T23:06:35.0904713+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Python\\projet 3.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\projet 3.py",
+    "FileSize": 1212,
+    "TransferTimeMs": 0
+  },
+  {
+    "Timestamp": "2026-04-20T23:06:35.0921867+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Python\\result cami.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\result cami.py",
+    "FileSize": 592,
+    "TransferTimeMs": 0
+  },
+  {
+    "Timestamp": "2026-04-20T23:06:35.0939338+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Python\\test 1.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\test 1.py",
+    "FileSize": 43,
+    "TransferTimeMs": 0
+  },
+  {
+    "Timestamp": "2026-04-20T23:06:35.0961171+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Python\\test 2.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\test 2.py",
+    "FileSize": 51,
+    "TransferTimeMs": 0
+  },
+  {
+    "Timestamp": "2026-04-20T23:06:35.0976384+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Python\\tp 1.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\tp 1.py",
+    "FileSize": 367,
+    "TransferTimeMs": 0
+  },
+  {
+    "Timestamp": "2026-04-20T23:06:35.0992407+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Python\\tp2.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\tp2.py",
+    "FileSize": 567,
+    "TransferTimeMs": 0
+  },
+  {
+    "Timestamp": "2026-04-20T23:06:35.1015383+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Python\\TP3.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\TP3.py",
+    "FileSize": 1428,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-20T23:06:35.1038258+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Python\\tp4.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\tp4.py",
+    "FileSize": 2156,
+    "TransferTimeMs": 0
+  },
+  {
+    "Timestamp": "2026-04-20T23:06:35.1056438+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Python\\tp5.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\tp5.py",
+    "FileSize": 1844,
+    "TransferTimeMs": 0
+  },
+  {
+    "Timestamp": "2026-04-20T23:06:35.1072031+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Python\\xoxo.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\xoxo.py",
+    "FileSize": 344,
+    "TransferTimeMs": 0
+  },
+  {
+    "Timestamp": "2026-04-20T23:06:35.110119+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Word \u002B Excel\\Excel.pdf",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Word \u002B Excel\\Excel.pdf",
+    "FileSize": 397454,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-20T23:06:35.1183717+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Word \u002B Excel\\Formation Excel.pdf",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Word \u002B Excel\\Formation Excel.pdf",
+    "FileSize": 3546603,
+    "TransferTimeMs": 6
+  },
+  {
+    "Timestamp": "2026-04-20T23:06:35.1241146+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Word \u002B Excel\\Formation Word.pdf",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Word \u002B Excel\\Formation Word.pdf",
+    "FileSize": 2215014,
+    "TransferTimeMs": 3
+  },
+  {
+    "Timestamp": "2026-04-20T23:06:35.1264804+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Word \u002B Excel\\TP Word.pdf",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Word \u002B Excel\\TP Word.pdf",
+    "FileSize": 152321,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-20T23:06:35.1287262+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Word \u002B Excel\\Word.pdf",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Word \u002B Excel\\Word.pdf",
+    "FileSize": 368591,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-20T23:09:43.8802908+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Apprenez \u00E0 programmer en Python - \u00E9dition 2 (Vincent Le Goff) (Z-Library).pdf",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Apprenez \u00E0 programmer en Python - \u00E9dition 2 (Vincent Le Goff) (Z-Library).pdf",
+    "FileSize": 4653964,
+    "TransferTimeMs": 4
+  },
+  {
+    "Timestamp": "2026-04-20T23:09:43.8837727+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\INTRODUCTION AU LANGAGE PYTHON.pdf",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\INTRODUCTION AU LANGAGE PYTHON.pdf",
+    "FileSize": 336863,
+    "TransferTimeMs": 0
+  },
+  {
+    "Timestamp": "2026-04-20T23:09:43.8855947+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Langage PYTHON.pdf",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Langage PYTHON.pdf",
+    "FileSize": 656001,
+    "TransferTimeMs": 0
+  },
+  {
+    "Timestamp": "2026-04-20T23:09:43.8877209+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\PYTHON TP 1.pdf",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\PYTHON TP 1.pdf",
+    "FileSize": 104246,
+    "TransferTimeMs": 0
+  },
+  {
+    "Timestamp": "2026-04-20T23:09:43.8894363+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\PYTHON TP 2.pdf",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\PYTHON TP 2.pdf",
+    "FileSize": 100092,
+    "TransferTimeMs": 0
+  },
+  {
+    "Timestamp": "2026-04-20T23:09:43.8909367+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\SECTION A.docx",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\SECTION A.docx",
+    "FileSize": 20880,
+    "TransferTimeMs": 0
+  },
+  {
+    "Timestamp": "2026-04-20T23:09:43.8927946+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\TP FINAL.pdf",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\TP FINAL.pdf",
+    "FileSize": 155748,
+    "TransferTimeMs": 0
+  },
+  {
+    "Timestamp": "2026-04-20T23:09:43.8948723+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\TP FONCTION.pdf",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\TP FONCTION.pdf",
+    "FileSize": 118214,
+    "TransferTimeMs": 0
+  },
+  {
+    "Timestamp": "2026-04-20T23:09:43.8967978+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Python\\2024 2.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\2024 2.py",
+    "FileSize": 367,
+    "TransferTimeMs": 0
+  },
+  {
+    "Timestamp": "2026-04-20T23:09:43.89834+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Python\\2024.3.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\2024.3.py",
+    "FileSize": 420,
+    "TransferTimeMs": 0
+  },
+  {
+    "Timestamp": "2026-04-20T23:09:43.90004+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Python\\2025.1.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\2025.1.py",
+    "FileSize": 1111,
+    "TransferTimeMs": 0
+  },
+  {
+    "Timestamp": "2026-04-20T23:09:43.9022686+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Python\\2025.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\2025.py",
+    "FileSize": 734,
+    "TransferTimeMs": 0
+  },
+  {
+    "Timestamp": "2026-04-20T23:09:43.904729+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Python\\biscuit.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\biscuit.py",
+    "FileSize": 101,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-20T23:09:43.9066229+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Python\\cami.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\cami.py",
+    "FileSize": 385,
+    "TransferTimeMs": 0
+  },
+  {
+    "Timestamp": "2026-04-20T23:09:43.9089892+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Python\\coller.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\coller.py",
+    "FileSize": 215,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-20T23:09:43.9124056+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Python\\exo1.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\exo1.py",
+    "FileSize": 97,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-20T23:09:43.9167984+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Python\\exo2.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\exo2.py",
+    "FileSize": 69,
+    "TransferTimeMs": 0
+  },
+  {
+    "Timestamp": "2026-04-20T23:09:43.919315+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Python\\exo3.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\exo3.py",
+    "FileSize": 251,
+    "TransferTimeMs": 0
+  },
+  {
+    "Timestamp": "2026-04-20T23:09:43.9216484+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Python\\exo4.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\exo4.py",
+    "FileSize": 180,
+    "TransferTimeMs": 0
+  },
+  {
+    "Timestamp": "2026-04-20T23:09:43.9239308+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Python\\hey.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\hey.py",
+    "FileSize": 379,
+    "TransferTimeMs": 0
+  },
+  {
+    "Timestamp": "2026-04-20T23:09:43.9257115+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Python\\holla.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\holla.py",
+    "FileSize": 1297,
+    "TransferTimeMs": 0
+  },
+  {
+    "Timestamp": "2026-04-20T23:09:43.9279978+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Python\\IDLE (Python 3.9 64-bit).lnk",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\IDLE (Python 3.9 64-bit).lnk",
+    "FileSize": 2697,
+    "TransferTimeMs": 0
+  },
+  {
+    "Timestamp": "2026-04-20T23:09:43.9298048+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Python\\jour.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\jour.py",
+    "FileSize": 130,
+    "TransferTimeMs": 0
+  },
+  {
+    "Timestamp": "2026-04-20T23:09:43.9316581+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Python\\kid.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\kid.py",
+    "FileSize": 205,
+    "TransferTimeMs": 0
+  },
+  {
+    "Timestamp": "2026-04-20T23:09:43.9334746+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Python\\mois.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\mois.py",
+    "FileSize": 411,
+    "TransferTimeMs": 0
+  },
+  {
+    "Timestamp": "2026-04-20T23:09:43.9352842+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Python\\projet 2024.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\projet 2024.py",
+    "FileSize": 1150,
+    "TransferTimeMs": 0
+  },
+  {
+    "Timestamp": "2026-04-20T23:09:43.9375057+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Python\\projet 3.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\projet 3.py",
+    "FileSize": 1212,
+    "TransferTimeMs": 0
+  },
+  {
+    "Timestamp": "2026-04-20T23:09:43.9396038+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Python\\result cami.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\result cami.py",
+    "FileSize": 592,
+    "TransferTimeMs": 0
+  },
+  {
+    "Timestamp": "2026-04-20T23:09:43.941417+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Python\\test 1.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\test 1.py",
+    "FileSize": 43,
+    "TransferTimeMs": 0
+  },
+  {
+    "Timestamp": "2026-04-20T23:09:43.9431446+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Python\\test 2.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\test 2.py",
+    "FileSize": 51,
+    "TransferTimeMs": 0
+  },
+  {
+    "Timestamp": "2026-04-20T23:09:43.9451452+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Python\\tp 1.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\tp 1.py",
+    "FileSize": 367,
+    "TransferTimeMs": 0
+  },
+  {
+    "Timestamp": "2026-04-20T23:09:43.9467473+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Python\\tp2.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\tp2.py",
+    "FileSize": 567,
+    "TransferTimeMs": 0
+  },
+  {
+    "Timestamp": "2026-04-20T23:09:43.948602+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Python\\TP3.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\TP3.py",
+    "FileSize": 1428,
+    "TransferTimeMs": 0
+  },
+  {
+    "Timestamp": "2026-04-20T23:09:43.9505922+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Python\\tp4.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\tp4.py",
+    "FileSize": 2156,
+    "TransferTimeMs": 0
+  },
+  {
+    "Timestamp": "2026-04-20T23:09:43.9530377+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Python\\tp5.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\tp5.py",
+    "FileSize": 1844,
+    "TransferTimeMs": 0
+  },
+  {
+    "Timestamp": "2026-04-20T23:09:43.9572535+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Python\\xoxo.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\xoxo.py",
+    "FileSize": 344,
+    "TransferTimeMs": 2
+  },
+  {
+    "Timestamp": "2026-04-20T23:09:43.9633917+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Word \u002B Excel\\Excel.pdf",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Word \u002B Excel\\Excel.pdf",
+    "FileSize": 397454,
+    "TransferTimeMs": 0
+  },
+  {
+    "Timestamp": "2026-04-20T23:09:43.9709701+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Word \u002B Excel\\Formation Excel.pdf",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Word \u002B Excel\\Formation Excel.pdf",
+    "FileSize": 3546603,
+    "TransferTimeMs": 5
+  },
+  {
+    "Timestamp": "2026-04-20T23:09:43.9780851+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Word \u002B Excel\\Formation Word.pdf",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Word \u002B Excel\\Formation Word.pdf",
+    "FileSize": 2215014,
+    "TransferTimeMs": 4
+  },
+  {
+    "Timestamp": "2026-04-20T23:09:43.9807024+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Word \u002B Excel\\TP Word.pdf",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Word \u002B Excel\\TP Word.pdf",
+    "FileSize": 152321,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-20T23:09:43.9843037+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Word \u002B Excel\\Word.pdf",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Word \u002B Excel\\Word.pdf",
+    "FileSize": 368591,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-20T23:09:43.9971435+02:00",
+    "BackupName": "cami",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\python\\apprendre_python3_5 -.pdf",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve3\\apprendre_python3_5 -.pdf",
+    "FileSize": 6304951,
+    "TransferTimeMs": 7
+  },
+  {
+    "Timestamp": "2026-04-20T23:09:44.0069844+02:00",
+    "BackupName": "cami",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\python\\Apprenez \u00E0 programmer en Python - \u00E9dition 2 (Vincent Le Goff) (Z-Library).pdf",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve3\\Apprenez \u00E0 programmer en Python - \u00E9dition 2 (Vincent Le Goff) (Z-Library).pdf",
+    "FileSize": 4653964,
+    "TransferTimeMs": 6
+  },
+  {
+    "Timestamp": "2026-04-20T23:09:44.0121482+02:00",
+    "BackupName": "cami",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\python\\INTRODUCTION AU LANGAGE PYTHON.pdf",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve3\\INTRODUCTION AU LANGAGE PYTHON.pdf",
+    "FileSize": 336863,
+    "TransferTimeMs": 2
+  },
+  {
+    "Timestamp": "2026-04-20T23:09:44.0173818+02:00",
+    "BackupName": "cami",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\python\\Langage PYTHON.pdf",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve3\\Langage PYTHON.pdf",
+    "FileSize": 656001,
+    "TransferTimeMs": 2
+  },
+  {
+    "Timestamp": "2026-04-20T23:09:44.02106+02:00",
+    "BackupName": "cami",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\python\\PYTHON TP 1.pdf",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve3\\PYTHON TP 1.pdf",
+    "FileSize": 104246,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-20T23:09:44.024908+02:00",
+    "BackupName": "cami",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\python\\PYTHON TP 2.pdf",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve3\\PYTHON TP 2.pdf",
+    "FileSize": 100092,
+    "TransferTimeMs": 2
+  },
+  {
+    "Timestamp": "2026-04-20T23:16:09.1849248+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Apprenez \u00E0 programmer en Python - \u00E9dition 2 (Vincent Le Goff) (Z-Library).pdf",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Apprenez \u00E0 programmer en Python - \u00E9dition 2 (Vincent Le Goff) (Z-Library).pdf",
+    "FileSize": 4653964,
+    "TransferTimeMs": 5
+  },
+  {
+    "Timestamp": "2026-04-20T23:16:09.1881712+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Python\\2024 2.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\2024 2.py",
+    "FileSize": 367,
+    "TransferTimeMs": 0
+  },
+  {
+    "Timestamp": "2026-04-20T23:16:09.1897755+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Python\\2024.3.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\2024.3.py",
+    "FileSize": 420,
+    "TransferTimeMs": 0
+  },
+  {
+    "Timestamp": "2026-04-20T23:16:09.1918026+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Python\\2025.1.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\2025.1.py",
+    "FileSize": 1111,
+    "TransferTimeMs": 0
+  },
+  {
+    "Timestamp": "2026-04-20T23:16:09.1934537+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Python\\2025.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\2025.py",
+    "FileSize": 734,
+    "TransferTimeMs": 0
+  },
+  {
+    "Timestamp": "2026-04-20T23:16:09.1949449+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Python\\biscuit.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\biscuit.py",
+    "FileSize": 101,
+    "TransferTimeMs": 0
+  },
+  {
+    "Timestamp": "2026-04-20T23:16:09.1965177+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Python\\cami.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\cami.py",
+    "FileSize": 385,
+    "TransferTimeMs": 0
+  },
+  {
+    "Timestamp": "2026-04-20T23:16:09.1978746+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Python\\coller.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\coller.py",
+    "FileSize": 215,
+    "TransferTimeMs": 0
+  },
+  {
+    "Timestamp": "2026-04-20T23:16:09.1993865+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Python\\exo1.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\exo1.py",
+    "FileSize": 97,
+    "TransferTimeMs": 0
+  },
+  {
+    "Timestamp": "2026-04-20T23:16:09.2008641+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Python\\exo2.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\exo2.py",
+    "FileSize": 69,
+    "TransferTimeMs": 0
+  },
+  {
+    "Timestamp": "2026-04-20T23:16:09.2023708+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Python\\exo3.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\exo3.py",
+    "FileSize": 251,
+    "TransferTimeMs": 0
+  },
+  {
+    "Timestamp": "2026-04-20T23:16:09.2041596+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Python\\exo4.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\exo4.py",
+    "FileSize": 180,
+    "TransferTimeMs": 0
+  },
+  {
+    "Timestamp": "2026-04-20T23:16:09.2056129+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Python\\hey.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\hey.py",
+    "FileSize": 379,
+    "TransferTimeMs": 0
+  },
+  {
+    "Timestamp": "2026-04-20T23:16:09.2075191+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Python\\holla.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\holla.py",
+    "FileSize": 1297,
+    "TransferTimeMs": 0
+  },
+  {
+    "Timestamp": "2026-04-20T23:16:09.2100212+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Python\\IDLE (Python 3.9 64-bit).lnk",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\IDLE (Python 3.9 64-bit).lnk",
+    "FileSize": 2697,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-20T23:16:09.2121167+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Python\\jour.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\jour.py",
+    "FileSize": 130,
+    "TransferTimeMs": 0
+  },
+  {
+    "Timestamp": "2026-04-20T23:16:09.2136239+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Python\\kid.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\kid.py",
+    "FileSize": 205,
+    "TransferTimeMs": 0
+  },
+  {
+    "Timestamp": "2026-04-20T23:16:09.2164646+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Python\\mois.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\mois.py",
+    "FileSize": 411,
+    "TransferTimeMs": 0
+  },
+  {
+    "Timestamp": "2026-04-20T23:16:09.2207896+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Python\\projet 2024.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\projet 2024.py",
+    "FileSize": 1150,
+    "TransferTimeMs": 2
+  },
+  {
+    "Timestamp": "2026-04-20T23:16:09.2231108+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Python\\projet 3.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\projet 3.py",
+    "FileSize": 1212,
+    "TransferTimeMs": 0
+  },
+  {
+    "Timestamp": "2026-04-20T23:16:09.2257855+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Python\\result cami.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\result cami.py",
+    "FileSize": 592,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-20T23:16:09.2284835+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Python\\test 1.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\test 1.py",
+    "FileSize": 43,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-20T23:16:09.2318299+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Python\\test 2.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\test 2.py",
+    "FileSize": 51,
+    "TransferTimeMs": 0
+  },
+  {
+    "Timestamp": "2026-04-20T23:16:09.2334492+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Python\\tp 1.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\tp 1.py",
+    "FileSize": 367,
+    "TransferTimeMs": 0
+  },
+  {
+    "Timestamp": "2026-04-20T23:16:09.235846+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Python\\tp2.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\tp2.py",
+    "FileSize": 567,
+    "TransferTimeMs": 0
+  },
+  {
+    "Timestamp": "2026-04-20T23:16:09.2374971+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Python\\TP3.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\TP3.py",
+    "FileSize": 1428,
+    "TransferTimeMs": 0
+  },
+  {
+    "Timestamp": "2026-04-20T23:16:09.2391495+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Python\\tp4.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\tp4.py",
+    "FileSize": 2156,
+    "TransferTimeMs": 0
+  },
+  {
+    "Timestamp": "2026-04-20T23:16:09.2412403+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Python\\tp5.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\tp5.py",
+    "FileSize": 1844,
+    "TransferTimeMs": 0
+  },
+  {
+    "Timestamp": "2026-04-20T23:16:09.2429546+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Python\\xoxo.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\xoxo.py",
+    "FileSize": 344,
+    "TransferTimeMs": 0
+  },
+  {
+    "Timestamp": "2026-04-20T23:16:09.2453665+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Word \u002B Excel\\Excel.pdf",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Word \u002B Excel\\Excel.pdf",
+    "FileSize": 397454,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-20T23:16:09.251631+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Word \u002B Excel\\Formation Excel.pdf",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Word \u002B Excel\\Formation Excel.pdf",
+    "FileSize": 3546603,
+    "TransferTimeMs": 5
+  },
+  {
+    "Timestamp": "2026-04-20T23:16:09.2583301+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Word \u002B Excel\\Formation Word.pdf",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Word \u002B Excel\\Formation Word.pdf",
+    "FileSize": 2215014,
+    "TransferTimeMs": 3
+  },
+  {
+    "Timestamp": "2026-04-20T23:16:09.2607792+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Word \u002B Excel\\TP Word.pdf",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Word \u002B Excel\\TP Word.pdf",
+    "FileSize": 152321,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-20T23:16:09.2631243+02:00",
+    "BackupName": "Tueno",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\TP INFO\\Word \u002B Excel\\Word.pdf",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve2\\Word \u002B Excel\\Word.pdf",
+    "FileSize": 368591,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-20T23:19:51.0470477+02:00",
+    "BackupName": "kiki",
+    "SourceFile": "C:\\Users\\HP\\Documents\\anaconda_projects\\db\\project_filebrowser.db",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve3\\db\\project_filebrowser.db",
+    "FileSize": 32768,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-20T23:24:11.6515916+02:00",
+    "BackupName": "kiki",
+    "SourceFile": "C:\\Users\\HP\\Documents\\anaconda_projects\\db04155b-b355-4fe2-8aee-159ef0d33952\\kiki.txt",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve3\\db04155b-b355-4fe2-8aee-159ef0d33952\\kiki.txt",
+    "FileSize": 0,
+    "TransferTimeMs": 0
+  },
+  {
+    "Timestamp": "2026-04-20T23:24:11.6534195+02:00",
+    "BackupName": "kiki",
+    "SourceFile": "C:\\Users\\HP\\Documents\\anaconda_projects\\db04155b-b355-4fe2-8aee-159ef0d33952\\plantain.txt",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve3\\db04155b-b355-4fe2-8aee-159ef0d33952\\plantain.txt",
+    "FileSize": 0,
+    "TransferTimeMs": 0
+  },
+  {
+    "Timestamp": "2026-04-20T23:27:40.5074476+02:00",
+    "BackupName": "kiki",
+    "SourceFile": "C:\\Users\\HP\\Documents\\anaconda_projects\\db\\project_filebrowser.db",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve3\\db\\project_filebrowser.db",
+    "FileSize": 32768,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-20T23:27:40.5102597+02:00",
+    "BackupName": "kiki",
+    "SourceFile": "C:\\Users\\HP\\Documents\\anaconda_projects\\db04155b-b355-4fe2-8aee-159ef0d33952\\kiki.txt",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve3\\db04155b-b355-4fe2-8aee-159ef0d33952\\kiki.txt",
+    "FileSize": 0,
+    "TransferTimeMs": 0
+  },
+  {
+    "Timestamp": "2026-04-20T23:27:40.5117851+02:00",
+    "BackupName": "kiki",
+    "SourceFile": "C:\\Users\\HP\\Documents\\anaconda_projects\\db04155b-b355-4fe2-8aee-159ef0d33952\\plantain.txt",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve3\\db04155b-b355-4fe2-8aee-159ef0d33952\\plantain.txt",
+    "FileSize": 0,
+    "TransferTimeMs": 0
+  },
+  {
+    "Timestamp": "2026-04-20T23:28:49.9149447+02:00",
+    "BackupName": "kiki",
+    "SourceFile": "C:\\Users\\HP\\Documents\\anaconda_projects\\db\\Nouveau dossier\\Picture1.gif",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\sauve3\\db\\Nouveau dossier\\Picture1.gif",
+    "FileSize": 15084,
+    "TransferTimeMs": 0
+  }
+]

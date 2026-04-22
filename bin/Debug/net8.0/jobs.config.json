@@ -1,0 +1,34 @@
+[
+  {
+    "Id": 2,
+    "Name": "cami",
+    "SourcePath": "C:\\Users\\HP\\Desktop\\Mon prems",
+    "TargetPath": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde",
+    "Type": 0,
+    "LastExecutionTime": "0001-01-01T00:00:00"
+  },
+  {
+    "Id": 3,
+    "Name": "arthur",
+    "SourcePath": "C:\\Users\\HP\\Desktop\\sauve2",
+    "TargetPath": "C:\\Users\\HP\\Desktop\\Sauvegarde",
+    "Type": 0,
+    "LastExecutionTime": "2026-04-22T01:02:55.7289358+02:00"
+  },
+  {
+    "Id": 4,
+    "Name": "nathan",
+    "SourcePath": "C:\\Program Files",
+    "TargetPath": "C:\\Users\\HP\\Desktop\\disque",
+    "Type": 0,
+    "LastExecutionTime": "0001-01-01T00:00:00"
+  },
+  {
+    "Id": 1,
+    "Name": "bastien",
+    "SourcePath": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde",
+    "TargetPath": "C:\\Users\\HP\\Desktop\\disque",
+    "Type": 0,
+    "LastExecutionTime": "2026-04-22T17:48:01.8420859+02:00"
+  }
+]

@@ -1,0 +1,2650 @@
+[
+  {
+    "Timestamp": "2026-04-21T10:18:26.4777929+02:00",
+    "BackupName": "Astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Apprenez \u00E0 programmer en Python - \u00E9dition 2 (Vincent Le Goff) (Z-Library).pdf",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Apprenez \u00E0 programmer en Python - \u00E9dition 2 (Vincent Le Goff) (Z-Library).pdf",
+    "FileSize": 4653964,
+    "TransferTimeMs": 10
+  },
+  {
+    "Timestamp": "2026-04-21T10:18:26.5110461+02:00",
+    "BackupName": "Astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\INTRODUCTION AU LANGAGE PYTHON.pdf",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\INTRODUCTION AU LANGAGE PYTHON.pdf",
+    "FileSize": 336863,
+    "TransferTimeMs": 2
+  },
+  {
+    "Timestamp": "2026-04-21T10:18:26.5191268+02:00",
+    "BackupName": "Astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Langage PYTHON.pdf",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Langage PYTHON.pdf",
+    "FileSize": 656001,
+    "TransferTimeMs": 3
+  },
+  {
+    "Timestamp": "2026-04-21T10:18:26.5229169+02:00",
+    "BackupName": "Astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\PYTHON TP 1.pdf",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\PYTHON TP 1.pdf",
+    "FileSize": 104246,
+    "TransferTimeMs": 2
+  },
+  {
+    "Timestamp": "2026-04-21T10:18:26.5268038+02:00",
+    "BackupName": "Astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\PYTHON TP 2.pdf",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\PYTHON TP 2.pdf",
+    "FileSize": 100092,
+    "TransferTimeMs": 2
+  },
+  {
+    "Timestamp": "2026-04-21T10:18:26.5349904+02:00",
+    "BackupName": "Astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\SECTION A.docx",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\SECTION A.docx",
+    "FileSize": 20880,
+    "TransferTimeMs": 6
+  },
+  {
+    "Timestamp": "2026-04-21T10:18:26.5407443+02:00",
+    "BackupName": "Astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\TP FINAL.pdf",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\TP FINAL.pdf",
+    "FileSize": 155748,
+    "TransferTimeMs": 2
+  },
+  {
+    "Timestamp": "2026-04-21T10:18:26.5450583+02:00",
+    "BackupName": "Astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\TP FONCTION.pdf",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\TP FONCTION.pdf",
+    "FileSize": 118214,
+    "TransferTimeMs": 2
+  },
+  {
+    "Timestamp": "2026-04-21T10:18:26.5489877+02:00",
+    "BackupName": "Astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\2024 2.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\2024 2.py",
+    "FileSize": 367,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:18:26.5533632+02:00",
+    "BackupName": "Astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\2024.3.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\2024.3.py",
+    "FileSize": 420,
+    "TransferTimeMs": 2
+  },
+  {
+    "Timestamp": "2026-04-21T10:18:26.5572089+02:00",
+    "BackupName": "Astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\2025.1.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\2025.1.py",
+    "FileSize": 1111,
+    "TransferTimeMs": 2
+  },
+  {
+    "Timestamp": "2026-04-21T10:18:26.5628718+02:00",
+    "BackupName": "Astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\2025.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\2025.py",
+    "FileSize": 734,
+    "TransferTimeMs": 2
+  },
+  {
+    "Timestamp": "2026-04-21T10:18:26.5689177+02:00",
+    "BackupName": "Astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\biscuit.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\biscuit.py",
+    "FileSize": 101,
+    "TransferTimeMs": 3
+  },
+  {
+    "Timestamp": "2026-04-21T10:18:26.5747613+02:00",
+    "BackupName": "Astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\cami.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\cami.py",
+    "FileSize": 385,
+    "TransferTimeMs": 2
+  },
+  {
+    "Timestamp": "2026-04-21T10:18:26.5816467+02:00",
+    "BackupName": "Astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\coller.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\coller.py",
+    "FileSize": 215,
+    "TransferTimeMs": 2
+  },
+  {
+    "Timestamp": "2026-04-21T10:18:26.5889238+02:00",
+    "BackupName": "Astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\exo1.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\exo1.py",
+    "FileSize": 97,
+    "TransferTimeMs": 2
+  },
+  {
+    "Timestamp": "2026-04-21T10:18:26.592628+02:00",
+    "BackupName": "Astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\exo2.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\exo2.py",
+    "FileSize": 69,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:18:26.5962811+02:00",
+    "BackupName": "Astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\exo3.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\exo3.py",
+    "FileSize": 251,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:18:26.6016831+02:00",
+    "BackupName": "Astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\exo4.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\exo4.py",
+    "FileSize": 180,
+    "TransferTimeMs": 2
+  },
+  {
+    "Timestamp": "2026-04-21T10:18:26.6062067+02:00",
+    "BackupName": "Astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\hey.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\hey.py",
+    "FileSize": 379,
+    "TransferTimeMs": 2
+  },
+  {
+    "Timestamp": "2026-04-21T10:18:26.6128432+02:00",
+    "BackupName": "Astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\holla.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\holla.py",
+    "FileSize": 1297,
+    "TransferTimeMs": 4
+  },
+  {
+    "Timestamp": "2026-04-21T10:18:26.6198376+02:00",
+    "BackupName": "Astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\IDLE (Python 3.9 64-bit).lnk",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\IDLE (Python 3.9 64-bit).lnk",
+    "FileSize": 2697,
+    "TransferTimeMs": 4
+  },
+  {
+    "Timestamp": "2026-04-21T10:18:26.6237439+02:00",
+    "BackupName": "Astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\jour.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\jour.py",
+    "FileSize": 130,
+    "TransferTimeMs": 2
+  },
+  {
+    "Timestamp": "2026-04-21T10:18:26.6273868+02:00",
+    "BackupName": "Astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\kid.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\kid.py",
+    "FileSize": 205,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:18:26.6330303+02:00",
+    "BackupName": "Astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\mois.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\mois.py",
+    "FileSize": 411,
+    "TransferTimeMs": 2
+  },
+  {
+    "Timestamp": "2026-04-21T10:18:26.6383549+02:00",
+    "BackupName": "Astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\projet 2024.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\projet 2024.py",
+    "FileSize": 1150,
+    "TransferTimeMs": 2
+  },
+  {
+    "Timestamp": "2026-04-21T10:18:26.6432815+02:00",
+    "BackupName": "Astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\projet 3.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\projet 3.py",
+    "FileSize": 1212,
+    "TransferTimeMs": 3
+  },
+  {
+    "Timestamp": "2026-04-21T10:18:26.6505512+02:00",
+    "BackupName": "Astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\result cami.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\result cami.py",
+    "FileSize": 592,
+    "TransferTimeMs": 2
+  },
+  {
+    "Timestamp": "2026-04-21T10:18:26.6558191+02:00",
+    "BackupName": "Astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\test 1.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\test 1.py",
+    "FileSize": 43,
+    "TransferTimeMs": 2
+  },
+  {
+    "Timestamp": "2026-04-21T10:18:26.6594679+02:00",
+    "BackupName": "Astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\test 2.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\test 2.py",
+    "FileSize": 51,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:18:26.663188+02:00",
+    "BackupName": "Astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\tp 1.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\tp 1.py",
+    "FileSize": 367,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:18:26.6666105+02:00",
+    "BackupName": "Astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\tp2.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\tp2.py",
+    "FileSize": 567,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:18:26.6732744+02:00",
+    "BackupName": "Astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\TP3.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\TP3.py",
+    "FileSize": 1428,
+    "TransferTimeMs": 4
+  },
+  {
+    "Timestamp": "2026-04-21T10:18:26.6768109+02:00",
+    "BackupName": "Astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\tp4.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\tp4.py",
+    "FileSize": 2156,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:18:26.6806617+02:00",
+    "BackupName": "Astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\tp5.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\tp5.py",
+    "FileSize": 1844,
+    "TransferTimeMs": 2
+  },
+  {
+    "Timestamp": "2026-04-21T10:18:26.6857672+02:00",
+    "BackupName": "Astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\xoxo.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\xoxo.py",
+    "FileSize": 344,
+    "TransferTimeMs": 2
+  },
+  {
+    "Timestamp": "2026-04-21T10:18:26.6902453+02:00",
+    "BackupName": "Astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Word \u002B Excel\\Excel.pdf",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Word \u002B Excel\\Excel.pdf",
+    "FileSize": 397454,
+    "TransferTimeMs": 2
+  },
+  {
+    "Timestamp": "2026-04-21T10:18:26.6998887+02:00",
+    "BackupName": "Astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Word \u002B Excel\\Formation Excel.pdf",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Word \u002B Excel\\Formation Excel.pdf",
+    "FileSize": 3546603,
+    "TransferTimeMs": 7
+  },
+  {
+    "Timestamp": "2026-04-21T10:18:26.708256+02:00",
+    "BackupName": "Astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Word \u002B Excel\\Formation Word.pdf",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Word \u002B Excel\\Formation Word.pdf",
+    "FileSize": 2215014,
+    "TransferTimeMs": 4
+  },
+  {
+    "Timestamp": "2026-04-21T10:18:26.7128533+02:00",
+    "BackupName": "Astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Word \u002B Excel\\TP Word.pdf",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Word \u002B Excel\\TP Word.pdf",
+    "FileSize": 152321,
+    "TransferTimeMs": 2
+  },
+  {
+    "Timestamp": "2026-04-21T10:18:26.7176753+02:00",
+    "BackupName": "Astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Word \u002B Excel\\Word.pdf",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Word \u002B Excel\\Word.pdf",
+    "FileSize": 368591,
+    "TransferTimeMs": 2
+  },
+  {
+    "Timestamp": "2026-04-21T10:26:34.2242189+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\SAUV1\\Anelka MAPA KOLLA..pdf",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Anelka MAPA KOLLA..pdf",
+    "FileSize": 81237,
+    "TransferTimeMs": 48
+  },
+  {
+    "Timestamp": "2026-04-21T10:26:34.2385085+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\SAUV1\\InventaireCellflex.xlsx",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\InventaireCellflex.xlsx",
+    "FileSize": 13280,
+    "TransferTimeMs": 2
+  },
+  {
+    "Timestamp": "2026-04-21T10:26:34.244691+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\SAUV1\\\uD83C\uDF1F Explication simple du projet.docx",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\\uD83C\uDF1F Explication simple du projet.docx",
+    "FileSize": 17329,
+    "TransferTimeMs": 2
+  },
+  {
+    "Timestamp": "2026-04-21T10:26:39.3706047+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Apprenez \u00E0 programmer en Python - \u00E9dition 2 (Vincent Le Goff) (Z-Library).pdf",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Apprenez \u00E0 programmer en Python - \u00E9dition 2 (Vincent Le Goff) (Z-Library).pdf",
+    "FileSize": 4653964,
+    "TransferTimeMs": 50
+  },
+  {
+    "Timestamp": "2026-04-21T10:26:39.3766372+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\2024 2.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\2024 2.py",
+    "FileSize": 367,
+    "TransferTimeMs": 2
+  },
+  {
+    "Timestamp": "2026-04-21T10:26:39.3818463+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\2024.3.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\2024.3.py",
+    "FileSize": 420,
+    "TransferTimeMs": 2
+  },
+  {
+    "Timestamp": "2026-04-21T10:26:39.3855537+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\2025.1.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\2025.1.py",
+    "FileSize": 1111,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:26:39.3907951+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\2025.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\2025.py",
+    "FileSize": 734,
+    "TransferTimeMs": 2
+  },
+  {
+    "Timestamp": "2026-04-21T10:26:39.3946547+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\biscuit.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\biscuit.py",
+    "FileSize": 101,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:26:39.3991758+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\cami.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\cami.py",
+    "FileSize": 385,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:26:39.4022168+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\coller.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\coller.py",
+    "FileSize": 215,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:26:39.4067836+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\exo1.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\exo1.py",
+    "FileSize": 97,
+    "TransferTimeMs": 2
+  },
+  {
+    "Timestamp": "2026-04-21T10:26:39.4099487+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\exo2.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\exo2.py",
+    "FileSize": 69,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:26:39.4129837+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\exo3.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\exo3.py",
+    "FileSize": 251,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:26:39.4166013+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\exo4.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\exo4.py",
+    "FileSize": 180,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:26:39.4203712+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\hey.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\hey.py",
+    "FileSize": 379,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:26:39.4270205+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\holla.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\holla.py",
+    "FileSize": 1297,
+    "TransferTimeMs": 4
+  },
+  {
+    "Timestamp": "2026-04-21T10:26:39.4307989+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\IDLE (Python 3.9 64-bit).lnk",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\IDLE (Python 3.9 64-bit).lnk",
+    "FileSize": 2697,
+    "TransferTimeMs": 2
+  },
+  {
+    "Timestamp": "2026-04-21T10:26:39.4339437+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\jour.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\jour.py",
+    "FileSize": 130,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:26:39.4390311+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\kid.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\kid.py",
+    "FileSize": 205,
+    "TransferTimeMs": 2
+  },
+  {
+    "Timestamp": "2026-04-21T10:26:39.4432857+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\mois.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\mois.py",
+    "FileSize": 411,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:26:39.446914+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\projet 2024.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\projet 2024.py",
+    "FileSize": 1150,
+    "TransferTimeMs": 2
+  },
+  {
+    "Timestamp": "2026-04-21T10:26:39.4510722+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\projet 3.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\projet 3.py",
+    "FileSize": 1212,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:26:39.4547144+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\result cami.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\result cami.py",
+    "FileSize": 592,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:26:39.4604495+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\test 1.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\test 1.py",
+    "FileSize": 43,
+    "TransferTimeMs": 2
+  },
+  {
+    "Timestamp": "2026-04-21T10:26:39.4644179+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\test 2.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\test 2.py",
+    "FileSize": 51,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:26:39.4679253+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\tp 1.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\tp 1.py",
+    "FileSize": 367,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:26:39.4713417+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\tp2.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\tp2.py",
+    "FileSize": 567,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:26:39.4769251+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\TP3.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\TP3.py",
+    "FileSize": 1428,
+    "TransferTimeMs": 2
+  },
+  {
+    "Timestamp": "2026-04-21T10:26:39.4814624+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\tp4.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\tp4.py",
+    "FileSize": 2156,
+    "TransferTimeMs": 2
+  },
+  {
+    "Timestamp": "2026-04-21T10:26:39.4855694+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\tp5.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\tp5.py",
+    "FileSize": 1844,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:26:39.4916633+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\xoxo.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\xoxo.py",
+    "FileSize": 344,
+    "TransferTimeMs": 2
+  },
+  {
+    "Timestamp": "2026-04-21T10:26:39.4960268+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Word \u002B Excel\\Excel.pdf",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Word \u002B Excel\\Excel.pdf",
+    "FileSize": 397454,
+    "TransferTimeMs": 2
+  },
+  {
+    "Timestamp": "2026-04-21T10:26:39.5047371+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Word \u002B Excel\\Formation Excel.pdf",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Word \u002B Excel\\Formation Excel.pdf",
+    "FileSize": 3546603,
+    "TransferTimeMs": 6
+  },
+  {
+    "Timestamp": "2026-04-21T10:26:39.5133117+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Word \u002B Excel\\Formation Word.pdf",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Word \u002B Excel\\Formation Word.pdf",
+    "FileSize": 2215014,
+    "TransferTimeMs": 5
+  },
+  {
+    "Timestamp": "2026-04-21T10:26:39.517999+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Word \u002B Excel\\TP Word.pdf",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Word \u002B Excel\\TP Word.pdf",
+    "FileSize": 152321,
+    "TransferTimeMs": 2
+  },
+  {
+    "Timestamp": "2026-04-21T10:26:39.5286251+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Word \u002B Excel\\Word.pdf",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Word \u002B Excel\\Word.pdf",
+    "FileSize": 368591,
+    "TransferTimeMs": 2
+  },
+  {
+    "Timestamp": "2026-04-21T10:27:21.3056686+02:00",
+    "BackupName": "Astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Apprenez \u00E0 programmer en Python - \u00E9dition 2 (Vincent Le Goff) (Z-Library).pdf",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Apprenez \u00E0 programmer en Python - \u00E9dition 2 (Vincent Le Goff) (Z-Library).pdf",
+    "FileSize": 4653964,
+    "TransferTimeMs": 6
+  },
+  {
+    "Timestamp": "2026-04-21T10:27:21.3117732+02:00",
+    "BackupName": "Astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\2024 2.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\2024 2.py",
+    "FileSize": 367,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:27:21.3166045+02:00",
+    "BackupName": "Astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\2024.3.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\2024.3.py",
+    "FileSize": 420,
+    "TransferTimeMs": 2
+  },
+  {
+    "Timestamp": "2026-04-21T10:27:21.3223516+02:00",
+    "BackupName": "Astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\2025.1.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\2025.1.py",
+    "FileSize": 1111,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:27:21.3277247+02:00",
+    "BackupName": "Astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\2025.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\2025.py",
+    "FileSize": 734,
+    "TransferTimeMs": 2
+  },
+  {
+    "Timestamp": "2026-04-21T10:27:21.3325469+02:00",
+    "BackupName": "Astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\biscuit.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\biscuit.py",
+    "FileSize": 101,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:27:21.3376812+02:00",
+    "BackupName": "Astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\cami.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\cami.py",
+    "FileSize": 385,
+    "TransferTimeMs": 2
+  },
+  {
+    "Timestamp": "2026-04-21T10:27:21.3430368+02:00",
+    "BackupName": "Astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\coller.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\coller.py",
+    "FileSize": 215,
+    "TransferTimeMs": 2
+  },
+  {
+    "Timestamp": "2026-04-21T10:27:21.3474922+02:00",
+    "BackupName": "Astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\exo1.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\exo1.py",
+    "FileSize": 97,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:27:21.3512125+02:00",
+    "BackupName": "Astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\exo2.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\exo2.py",
+    "FileSize": 69,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:27:21.3553868+02:00",
+    "BackupName": "Astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\exo3.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\exo3.py",
+    "FileSize": 251,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:27:21.3599442+02:00",
+    "BackupName": "Astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\exo4.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\exo4.py",
+    "FileSize": 180,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:27:21.3645213+02:00",
+    "BackupName": "Astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\hey.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\hey.py",
+    "FileSize": 379,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:27:21.3689383+02:00",
+    "BackupName": "Astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\holla.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\holla.py",
+    "FileSize": 1297,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:27:21.373134+02:00",
+    "BackupName": "Astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\IDLE (Python 3.9 64-bit).lnk",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\IDLE (Python 3.9 64-bit).lnk",
+    "FileSize": 2697,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:27:21.3781724+02:00",
+    "BackupName": "Astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\jour.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\jour.py",
+    "FileSize": 130,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:27:21.3816603+02:00",
+    "BackupName": "Astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\kid.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\kid.py",
+    "FileSize": 205,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:27:21.3850233+02:00",
+    "BackupName": "Astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\mois.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\mois.py",
+    "FileSize": 411,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:27:21.3885994+02:00",
+    "BackupName": "Astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\projet 2024.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\projet 2024.py",
+    "FileSize": 1150,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:27:21.3938865+02:00",
+    "BackupName": "Astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\projet 3.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\projet 3.py",
+    "FileSize": 1212,
+    "TransferTimeMs": 2
+  },
+  {
+    "Timestamp": "2026-04-21T10:27:21.397265+02:00",
+    "BackupName": "Astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\result cami.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\result cami.py",
+    "FileSize": 592,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:27:21.4003787+02:00",
+    "BackupName": "Astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\test 1.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\test 1.py",
+    "FileSize": 43,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:27:21.4032123+02:00",
+    "BackupName": "Astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\test 2.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\test 2.py",
+    "FileSize": 51,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:27:21.4060665+02:00",
+    "BackupName": "Astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\tp 1.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\tp 1.py",
+    "FileSize": 367,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:27:21.4111838+02:00",
+    "BackupName": "Astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\tp2.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\tp2.py",
+    "FileSize": 567,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:27:21.4148074+02:00",
+    "BackupName": "Astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\TP3.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\TP3.py",
+    "FileSize": 1428,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:27:21.4214644+02:00",
+    "BackupName": "Astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\tp4.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\tp4.py",
+    "FileSize": 2156,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:27:21.4247448+02:00",
+    "BackupName": "Astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\tp5.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\tp5.py",
+    "FileSize": 1844,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:27:21.4284067+02:00",
+    "BackupName": "Astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\xoxo.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\xoxo.py",
+    "FileSize": 344,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:27:21.431969+02:00",
+    "BackupName": "Astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Word \u002B Excel\\Excel.pdf",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Word \u002B Excel\\Excel.pdf",
+    "FileSize": 397454,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:27:21.4383686+02:00",
+    "BackupName": "Astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Word \u002B Excel\\Formation Excel.pdf",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Word \u002B Excel\\Formation Excel.pdf",
+    "FileSize": 3546603,
+    "TransferTimeMs": 4
+  },
+  {
+    "Timestamp": "2026-04-21T10:27:21.4464899+02:00",
+    "BackupName": "Astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Word \u002B Excel\\Formation Word.pdf",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Word \u002B Excel\\Formation Word.pdf",
+    "FileSize": 2215014,
+    "TransferTimeMs": 4
+  },
+  {
+    "Timestamp": "2026-04-21T10:27:21.451882+02:00",
+    "BackupName": "Astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Word \u002B Excel\\TP Word.pdf",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Word \u002B Excel\\TP Word.pdf",
+    "FileSize": 152321,
+    "TransferTimeMs": 2
+  },
+  {
+    "Timestamp": "2026-04-21T10:27:21.4566808+02:00",
+    "BackupName": "Astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Word \u002B Excel\\Word.pdf",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Word \u002B Excel\\Word.pdf",
+    "FileSize": 368591,
+    "TransferTimeMs": 2
+  },
+  {
+    "Timestamp": "2026-04-21T10:27:21.4712018+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Apprenez \u00E0 programmer en Python - \u00E9dition 2 (Vincent Le Goff) (Z-Library).pdf",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Apprenez \u00E0 programmer en Python - \u00E9dition 2 (Vincent Le Goff) (Z-Library).pdf",
+    "FileSize": 4653964,
+    "TransferTimeMs": 5
+  },
+  {
+    "Timestamp": "2026-04-21T10:27:21.4743839+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\2024 2.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\2024 2.py",
+    "FileSize": 367,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:27:21.478316+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\2024.3.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\2024.3.py",
+    "FileSize": 420,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:27:21.4811949+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\2025.1.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\2025.1.py",
+    "FileSize": 1111,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:27:21.4845689+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\2025.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\2025.py",
+    "FileSize": 734,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:27:21.4879637+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\biscuit.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\biscuit.py",
+    "FileSize": 101,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:27:21.4926347+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\cami.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\cami.py",
+    "FileSize": 385,
+    "TransferTimeMs": 2
+  },
+  {
+    "Timestamp": "2026-04-21T10:27:21.4962844+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\coller.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\coller.py",
+    "FileSize": 215,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:27:21.5005207+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\exo1.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\exo1.py",
+    "FileSize": 97,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:27:21.503963+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\exo2.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\exo2.py",
+    "FileSize": 69,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:27:21.50755+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\exo3.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\exo3.py",
+    "FileSize": 251,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:27:21.5119011+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\exo4.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\exo4.py",
+    "FileSize": 180,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:27:21.5151821+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\hey.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\hey.py",
+    "FileSize": 379,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:27:21.5184399+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\holla.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\holla.py",
+    "FileSize": 1297,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:27:21.5268306+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\IDLE (Python 3.9 64-bit).lnk",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\IDLE (Python 3.9 64-bit).lnk",
+    "FileSize": 2697,
+    "TransferTimeMs": 2
+  },
+  {
+    "Timestamp": "2026-04-21T10:27:21.5297451+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\jour.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\jour.py",
+    "FileSize": 130,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:27:21.5325155+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\kid.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\kid.py",
+    "FileSize": 205,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:27:21.5355044+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\mois.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\mois.py",
+    "FileSize": 411,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:27:21.5391448+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\projet 2024.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\projet 2024.py",
+    "FileSize": 1150,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:27:21.5433421+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\projet 3.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\projet 3.py",
+    "FileSize": 1212,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:27:21.5466011+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\result cami.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\result cami.py",
+    "FileSize": 592,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:27:21.5494586+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\test 1.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\test 1.py",
+    "FileSize": 43,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:27:21.5524617+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\test 2.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\test 2.py",
+    "FileSize": 51,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:27:21.556803+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\tp 1.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\tp 1.py",
+    "FileSize": 367,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:27:21.5601895+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\tp2.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\tp2.py",
+    "FileSize": 567,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:27:21.5628047+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\TP3.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\TP3.py",
+    "FileSize": 1428,
+    "TransferTimeMs": 0
+  },
+  {
+    "Timestamp": "2026-04-21T10:27:21.5658986+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\tp4.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\tp4.py",
+    "FileSize": 2156,
+    "TransferTimeMs": 0
+  },
+  {
+    "Timestamp": "2026-04-21T10:27:21.5692146+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\tp5.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\tp5.py",
+    "FileSize": 1844,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:27:21.5722194+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\xoxo.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\xoxo.py",
+    "FileSize": 344,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:27:21.5757756+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Word \u002B Excel\\Excel.pdf",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Word \u002B Excel\\Excel.pdf",
+    "FileSize": 397454,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:27:21.582736+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Word \u002B Excel\\Formation Excel.pdf",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Word \u002B Excel\\Formation Excel.pdf",
+    "FileSize": 3546603,
+    "TransferTimeMs": 4
+  },
+  {
+    "Timestamp": "2026-04-21T10:27:21.5879765+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Word \u002B Excel\\Formation Word.pdf",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Word \u002B Excel\\Formation Word.pdf",
+    "FileSize": 2215014,
+    "TransferTimeMs": 3
+  },
+  {
+    "Timestamp": "2026-04-21T10:27:21.5917482+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Word \u002B Excel\\TP Word.pdf",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Word \u002B Excel\\TP Word.pdf",
+    "FileSize": 152321,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:27:21.595884+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Word \u002B Excel\\Word.pdf",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Word \u002B Excel\\Word.pdf",
+    "FileSize": 368591,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:30:43.8764582+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\SAUV1\\Anelka MAPA KOLLA..pdf",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Anelka MAPA KOLLA..pdf",
+    "FileSize": 81237,
+    "TransferTimeMs": 2
+  },
+  {
+    "Timestamp": "2026-04-21T10:30:43.883083+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\SAUV1\\InventaireCellflex.xlsx",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\InventaireCellflex.xlsx",
+    "FileSize": 13280,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:30:43.8880848+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\SAUV1\\\uD83C\uDF1F Explication simple du projet.docx",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\\uD83C\uDF1F Explication simple du projet.docx",
+    "FileSize": 17329,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:30:43.902393+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Apprenez \u00E0 programmer en Python - \u00E9dition 2 (Vincent Le Goff) (Z-Library).pdf",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Apprenez \u00E0 programmer en Python - \u00E9dition 2 (Vincent Le Goff) (Z-Library).pdf",
+    "FileSize": 4653964,
+    "TransferTimeMs": 5
+  },
+  {
+    "Timestamp": "2026-04-21T10:30:43.9228938+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\2024 2.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\2024 2.py",
+    "FileSize": 367,
+    "TransferTimeMs": 2
+  },
+  {
+    "Timestamp": "2026-04-21T10:30:43.930336+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\2024.3.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\2024.3.py",
+    "FileSize": 420,
+    "TransferTimeMs": 2
+  },
+  {
+    "Timestamp": "2026-04-21T10:30:43.9350556+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\2025.1.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\2025.1.py",
+    "FileSize": 1111,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:30:43.9394347+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\2025.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\2025.py",
+    "FileSize": 734,
+    "TransferTimeMs": 2
+  },
+  {
+    "Timestamp": "2026-04-21T10:30:43.9449016+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\biscuit.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\biscuit.py",
+    "FileSize": 101,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:30:43.9485455+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\cami.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\cami.py",
+    "FileSize": 385,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:30:43.9553963+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\coller.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\coller.py",
+    "FileSize": 215,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:30:43.9612758+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\exo1.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\exo1.py",
+    "FileSize": 97,
+    "TransferTimeMs": 3
+  },
+  {
+    "Timestamp": "2026-04-21T10:30:43.9650828+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\exo2.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\exo2.py",
+    "FileSize": 69,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:30:43.9686397+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\exo3.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\exo3.py",
+    "FileSize": 251,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:30:43.9720952+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\exo4.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\exo4.py",
+    "FileSize": 180,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:30:43.9762962+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\hey.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\hey.py",
+    "FileSize": 379,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:30:43.9794499+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\holla.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\holla.py",
+    "FileSize": 1297,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:30:43.983018+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\IDLE (Python 3.9 64-bit).lnk",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\IDLE (Python 3.9 64-bit).lnk",
+    "FileSize": 2697,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:30:43.9863801+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\jour.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\jour.py",
+    "FileSize": 130,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:30:43.989555+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\kid.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\kid.py",
+    "FileSize": 205,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:30:43.9933424+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\mois.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\mois.py",
+    "FileSize": 411,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:30:43.9966532+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\projet 2024.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\projet 2024.py",
+    "FileSize": 1150,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:30:43.9996278+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\projet 3.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\projet 3.py",
+    "FileSize": 1212,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:30:44.0027877+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\result cami.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\result cami.py",
+    "FileSize": 592,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:30:44.0084994+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\test 1.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\test 1.py",
+    "FileSize": 43,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:30:44.0126002+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\test 2.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\test 2.py",
+    "FileSize": 51,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:30:44.0154637+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\tp 1.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\tp 1.py",
+    "FileSize": 367,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:30:44.0183509+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\tp2.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\tp2.py",
+    "FileSize": 567,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:30:44.0225106+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\TP3.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\TP3.py",
+    "FileSize": 1428,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:30:44.0262064+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\tp4.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\tp4.py",
+    "FileSize": 2156,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:30:44.0291514+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\tp5.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\tp5.py",
+    "FileSize": 1844,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:30:44.0322456+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\xoxo.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\xoxo.py",
+    "FileSize": 344,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:30:44.03618+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Word \u002B Excel\\Excel.pdf",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Word \u002B Excel\\Excel.pdf",
+    "FileSize": 397454,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:30:44.0423483+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Word \u002B Excel\\Formation Excel.pdf",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Word \u002B Excel\\Formation Excel.pdf",
+    "FileSize": 3546603,
+    "TransferTimeMs": 4
+  },
+  {
+    "Timestamp": "2026-04-21T10:30:44.047206+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Word \u002B Excel\\Formation Word.pdf",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Word \u002B Excel\\Formation Word.pdf",
+    "FileSize": 2215014,
+    "TransferTimeMs": 2
+  },
+  {
+    "Timestamp": "2026-04-21T10:30:44.0507095+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Word \u002B Excel\\TP Word.pdf",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Word \u002B Excel\\TP Word.pdf",
+    "FileSize": 152321,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:30:44.0536059+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Word \u002B Excel\\Word.pdf",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Word \u002B Excel\\Word.pdf",
+    "FileSize": 368591,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:37:26.619583+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\SAUV1\\Anelka MAPA KOLLA..pdf",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Anelka MAPA KOLLA..pdf",
+    "FileSize": 81237,
+    "TransferTimeMs": 8
+  },
+  {
+    "Timestamp": "2026-04-21T10:37:26.636306+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\SAUV1\\InventaireCellflex.xlsx",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\InventaireCellflex.xlsx",
+    "FileSize": 13280,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:37:26.6416979+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\SAUV1\\\uD83C\uDF1F Explication simple du projet.docx",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\\uD83C\uDF1F Explication simple du projet.docx",
+    "FileSize": 17329,
+    "TransferTimeMs": 2
+  },
+  {
+    "Timestamp": "2026-04-21T10:37:26.6620169+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Apprenez \u00E0 programmer en Python - \u00E9dition 2 (Vincent Le Goff) (Z-Library).pdf",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Apprenez \u00E0 programmer en Python - \u00E9dition 2 (Vincent Le Goff) (Z-Library).pdf",
+    "FileSize": 4653964,
+    "TransferTimeMs": 12
+  },
+  {
+    "Timestamp": "2026-04-21T10:37:26.6665647+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\2024 2.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\2024 2.py",
+    "FileSize": 367,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:37:26.6726494+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\2024.3.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\2024.3.py",
+    "FileSize": 420,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:37:26.6771789+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\2025.1.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\2025.1.py",
+    "FileSize": 1111,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:37:26.6823335+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\2025.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\2025.py",
+    "FileSize": 734,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:37:26.6874681+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\biscuit.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\biscuit.py",
+    "FileSize": 101,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:37:26.6932341+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\cami.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\cami.py",
+    "FileSize": 385,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:37:26.6979564+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\coller.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\coller.py",
+    "FileSize": 215,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:37:26.7023228+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\exo1.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\exo1.py",
+    "FileSize": 97,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:37:26.7095992+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\exo2.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\exo2.py",
+    "FileSize": 69,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:37:26.7185136+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\exo3.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\exo3.py",
+    "FileSize": 251,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:37:26.7254499+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\exo4.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\exo4.py",
+    "FileSize": 180,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:37:26.730622+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\hey.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\hey.py",
+    "FileSize": 379,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:37:26.7353517+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\holla.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\holla.py",
+    "FileSize": 1297,
+    "TransferTimeMs": 0
+  },
+  {
+    "Timestamp": "2026-04-21T10:37:26.7421474+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\IDLE (Python 3.9 64-bit).lnk",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\IDLE (Python 3.9 64-bit).lnk",
+    "FileSize": 2697,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:37:26.747607+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\jour.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\jour.py",
+    "FileSize": 130,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:37:26.75545+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\kid.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\kid.py",
+    "FileSize": 205,
+    "TransferTimeMs": 2
+  },
+  {
+    "Timestamp": "2026-04-21T10:37:26.7659433+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\mois.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\mois.py",
+    "FileSize": 411,
+    "TransferTimeMs": 2
+  },
+  {
+    "Timestamp": "2026-04-21T10:37:26.7766292+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\projet 2024.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\projet 2024.py",
+    "FileSize": 1150,
+    "TransferTimeMs": 2
+  },
+  {
+    "Timestamp": "2026-04-21T10:37:26.7844713+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\projet 3.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\projet 3.py",
+    "FileSize": 1212,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:37:26.7925939+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\result cami.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\result cami.py",
+    "FileSize": 592,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:37:26.799743+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\test 1.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\test 1.py",
+    "FileSize": 43,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:37:26.8100376+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\test 2.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\test 2.py",
+    "FileSize": 51,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:37:26.8170936+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\tp 1.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\tp 1.py",
+    "FileSize": 367,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:37:26.8264182+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\tp2.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\tp2.py",
+    "FileSize": 567,
+    "TransferTimeMs": 2
+  },
+  {
+    "Timestamp": "2026-04-21T10:37:26.8358218+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\TP3.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\TP3.py",
+    "FileSize": 1428,
+    "TransferTimeMs": 2
+  },
+  {
+    "Timestamp": "2026-04-21T10:37:26.8456912+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\tp4.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\tp4.py",
+    "FileSize": 2156,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:37:26.8518992+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\tp5.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\tp5.py",
+    "FileSize": 1844,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:37:26.8582518+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\xoxo.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\xoxo.py",
+    "FileSize": 344,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:37:26.8669848+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Word \u002B Excel\\Excel.pdf",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Word \u002B Excel\\Excel.pdf",
+    "FileSize": 397454,
+    "TransferTimeMs": 4
+  },
+  {
+    "Timestamp": "2026-04-21T10:37:26.887735+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Word \u002B Excel\\Formation Excel.pdf",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Word \u002B Excel\\Formation Excel.pdf",
+    "FileSize": 3546603,
+    "TransferTimeMs": 11
+  },
+  {
+    "Timestamp": "2026-04-21T10:37:26.9053592+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Word \u002B Excel\\Formation Word.pdf",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Word \u002B Excel\\Formation Word.pdf",
+    "FileSize": 2215014,
+    "TransferTimeMs": 9
+  },
+  {
+    "Timestamp": "2026-04-21T10:37:26.9151433+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Word \u002B Excel\\TP Word.pdf",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Word \u002B Excel\\TP Word.pdf",
+    "FileSize": 152321,
+    "TransferTimeMs": 3
+  },
+  {
+    "Timestamp": "2026-04-21T10:37:26.9256016+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Word \u002B Excel\\Word.pdf",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Word \u002B Excel\\Word.pdf",
+    "FileSize": 368591,
+    "TransferTimeMs": 3
+  },
+  {
+    "Timestamp": "2026-04-21T10:46:09.6848131+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\SAUV1\\Anelka MAPA KOLLA..pdf",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Anelka MAPA KOLLA..pdf",
+    "FileSize": 81237,
+    "TransferTimeMs": 12
+  },
+  {
+    "Timestamp": "2026-04-21T10:46:09.7639189+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\SAUV1\\InventaireCellflex.xlsx",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\InventaireCellflex.xlsx",
+    "FileSize": 13280,
+    "TransferTimeMs": 7
+  },
+  {
+    "Timestamp": "2026-04-21T10:46:09.7842705+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\SAUV1\\\uD83C\uDF1F Explication simple du projet.docx",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\\uD83C\uDF1F Explication simple du projet.docx",
+    "FileSize": 17329,
+    "TransferTimeMs": 9
+  },
+  {
+    "Timestamp": "2026-04-21T10:46:09.8303095+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Apprenez \u00E0 programmer en Python - \u00E9dition 2 (Vincent Le Goff) (Z-Library).pdf",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Apprenez \u00E0 programmer en Python - \u00E9dition 2 (Vincent Le Goff) (Z-Library).pdf",
+    "FileSize": 4653964,
+    "TransferTimeMs": 15
+  },
+  {
+    "Timestamp": "2026-04-21T10:46:09.8406775+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\2024 2.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\2024 2.py",
+    "FileSize": 367,
+    "TransferTimeMs": 2
+  },
+  {
+    "Timestamp": "2026-04-21T10:46:09.8530978+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\2024.3.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\2024.3.py",
+    "FileSize": 420,
+    "TransferTimeMs": 2
+  },
+  {
+    "Timestamp": "2026-04-21T10:46:09.8683807+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\2025.1.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\2025.1.py",
+    "FileSize": 1111,
+    "TransferTimeMs": 6
+  },
+  {
+    "Timestamp": "2026-04-21T10:46:09.8795767+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\2025.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\2025.py",
+    "FileSize": 734,
+    "TransferTimeMs": 2
+  },
+  {
+    "Timestamp": "2026-04-21T10:46:09.8923393+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\biscuit.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\biscuit.py",
+    "FileSize": 101,
+    "TransferTimeMs": 3
+  },
+  {
+    "Timestamp": "2026-04-21T10:46:09.905892+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\cami.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\cami.py",
+    "FileSize": 385,
+    "TransferTimeMs": 2
+  },
+  {
+    "Timestamp": "2026-04-21T10:46:09.9192865+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\coller.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\coller.py",
+    "FileSize": 215,
+    "TransferTimeMs": 2
+  },
+  {
+    "Timestamp": "2026-04-21T10:46:09.9426853+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\exo1.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\exo1.py",
+    "FileSize": 97,
+    "TransferTimeMs": 2
+  },
+  {
+    "Timestamp": "2026-04-21T10:46:09.957573+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\exo2.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\exo2.py",
+    "FileSize": 69,
+    "TransferTimeMs": 2
+  },
+  {
+    "Timestamp": "2026-04-21T10:46:09.9696007+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\exo3.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\exo3.py",
+    "FileSize": 251,
+    "TransferTimeMs": 3
+  },
+  {
+    "Timestamp": "2026-04-21T10:46:09.9875391+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\exo4.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\exo4.py",
+    "FileSize": 180,
+    "TransferTimeMs": 4
+  },
+  {
+    "Timestamp": "2026-04-21T10:46:10.0019429+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\hey.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\hey.py",
+    "FileSize": 379,
+    "TransferTimeMs": 3
+  },
+  {
+    "Timestamp": "2026-04-21T10:46:10.0177787+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\holla.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\holla.py",
+    "FileSize": 1297,
+    "TransferTimeMs": 3
+  },
+  {
+    "Timestamp": "2026-04-21T10:46:10.0338334+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\IDLE (Python 3.9 64-bit).lnk",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\IDLE (Python 3.9 64-bit).lnk",
+    "FileSize": 2697,
+    "TransferTimeMs": 4
+  },
+  {
+    "Timestamp": "2026-04-21T10:46:10.0552569+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\jour.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\jour.py",
+    "FileSize": 130,
+    "TransferTimeMs": 4
+  },
+  {
+    "Timestamp": "2026-04-21T10:46:10.071767+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\kid.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\kid.py",
+    "FileSize": 205,
+    "TransferTimeMs": 3
+  },
+  {
+    "Timestamp": "2026-04-21T10:46:10.0892721+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\mois.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\mois.py",
+    "FileSize": 411,
+    "TransferTimeMs": 3
+  },
+  {
+    "Timestamp": "2026-04-21T10:46:10.1094454+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\projet 2024.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\projet 2024.py",
+    "FileSize": 1150,
+    "TransferTimeMs": 3
+  },
+  {
+    "Timestamp": "2026-04-21T10:46:10.1257598+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\projet 3.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\projet 3.py",
+    "FileSize": 1212,
+    "TransferTimeMs": 3
+  },
+  {
+    "Timestamp": "2026-04-21T10:46:10.1530412+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\result cami.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\result cami.py",
+    "FileSize": 592,
+    "TransferTimeMs": 2
+  },
+  {
+    "Timestamp": "2026-04-21T10:46:10.1683439+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\test 1.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\test 1.py",
+    "FileSize": 43,
+    "TransferTimeMs": 2
+  },
+  {
+    "Timestamp": "2026-04-21T10:46:10.1816612+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\test 2.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\test 2.py",
+    "FileSize": 51,
+    "TransferTimeMs": 3
+  },
+  {
+    "Timestamp": "2026-04-21T10:46:10.1985581+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\tp 1.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\tp 1.py",
+    "FileSize": 367,
+    "TransferTimeMs": 4
+  },
+  {
+    "Timestamp": "2026-04-21T10:46:10.2137645+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\tp2.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\tp2.py",
+    "FileSize": 567,
+    "TransferTimeMs": 4
+  },
+  {
+    "Timestamp": "2026-04-21T10:46:10.2251556+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\TP3.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\TP3.py",
+    "FileSize": 1428,
+    "TransferTimeMs": 2
+  },
+  {
+    "Timestamp": "2026-04-21T10:46:10.239036+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\tp4.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\tp4.py",
+    "FileSize": 2156,
+    "TransferTimeMs": 2
+  },
+  {
+    "Timestamp": "2026-04-21T10:46:10.2540851+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\tp5.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\tp5.py",
+    "FileSize": 1844,
+    "TransferTimeMs": 2
+  },
+  {
+    "Timestamp": "2026-04-21T10:46:10.2721855+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\xoxo.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Python\\xoxo.py",
+    "FileSize": 344,
+    "TransferTimeMs": 2
+  },
+  {
+    "Timestamp": "2026-04-21T10:46:10.2918551+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Word \u002B Excel\\Excel.pdf",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Word \u002B Excel\\Excel.pdf",
+    "FileSize": 397454,
+    "TransferTimeMs": 7
+  },
+  {
+    "Timestamp": "2026-04-21T10:46:10.3168506+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Word \u002B Excel\\Formation Excel.pdf",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Word \u002B Excel\\Formation Excel.pdf",
+    "FileSize": 3546603,
+    "TransferTimeMs": 12
+  },
+  {
+    "Timestamp": "2026-04-21T10:46:10.3365573+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Word \u002B Excel\\Formation Word.pdf",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Word \u002B Excel\\Formation Word.pdf",
+    "FileSize": 2215014,
+    "TransferTimeMs": 11
+  },
+  {
+    "Timestamp": "2026-04-21T10:46:10.3618317+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Word \u002B Excel\\TP Word.pdf",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Word \u002B Excel\\TP Word.pdf",
+    "FileSize": 152321,
+    "TransferTimeMs": 9
+  },
+  {
+    "Timestamp": "2026-04-21T10:46:10.3824332+02:00",
+    "BackupName": "anelka",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Word \u002B Excel\\Word.pdf",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Projet sauvegaurde\\Word \u002B Excel\\Word.pdf",
+    "FileSize": 368591,
+    "TransferTimeMs": 7
+  },
+  {
+    "Timestamp": "2026-04-21T10:56:09.1806505+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\Mon prems\\cami.slnf",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Sauvegarde\\cami.slnf",
+    "FileSize": 148,
+    "TransferTimeMs": 2
+  },
+  {
+    "Timestamp": "2026-04-21T10:56:09.1947865+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\Mon prems\\readme.txt",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Sauvegarde\\readme.txt",
+    "FileSize": 19,
+    "TransferTimeMs": 0
+  },
+  {
+    "Timestamp": "2026-04-21T10:56:09.2000078+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\Mon prems\\.git\\COMMIT_EDITMSG",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Sauvegarde\\.git\\COMMIT_EDITMSG",
+    "FileSize": 34,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:56:09.2065139+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\Mon prems\\.git\\config",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Sauvegarde\\.git\\config",
+    "FileSize": 189,
+    "TransferTimeMs": 3
+  },
+  {
+    "Timestamp": "2026-04-21T10:56:09.2112567+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\Mon prems\\.git\\description",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Sauvegarde\\.git\\description",
+    "FileSize": 73,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:56:09.2160274+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\Mon prems\\.git\\HEAD",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Sauvegarde\\.git\\HEAD",
+    "FileSize": 23,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:56:09.2210244+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\Mon prems\\.git\\index",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Sauvegarde\\.git\\index",
+    "FileSize": 145,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:56:09.2262006+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\Mon prems\\.git\\hooks\\applypatch-msg.sample",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Sauvegarde\\.git\\hooks\\applypatch-msg.sample",
+    "FileSize": 478,
+    "TransferTimeMs": 0
+  },
+  {
+    "Timestamp": "2026-04-21T10:56:09.2317064+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\Mon prems\\.git\\hooks\\commit-msg.sample",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Sauvegarde\\.git\\hooks\\commit-msg.sample",
+    "FileSize": 896,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:56:09.2372087+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\Mon prems\\.git\\hooks\\fsmonitor-watchman.sample",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Sauvegarde\\.git\\hooks\\fsmonitor-watchman.sample",
+    "FileSize": 4726,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:56:09.2472857+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\Mon prems\\.git\\hooks\\post-update.sample",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Sauvegarde\\.git\\hooks\\post-update.sample",
+    "FileSize": 189,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:56:09.2529532+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\Mon prems\\.git\\hooks\\pre-applypatch.sample",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Sauvegarde\\.git\\hooks\\pre-applypatch.sample",
+    "FileSize": 424,
+    "TransferTimeMs": 0
+  },
+  {
+    "Timestamp": "2026-04-21T10:56:09.2581361+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\Mon prems\\.git\\hooks\\pre-commit.sample",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Sauvegarde\\.git\\hooks\\pre-commit.sample",
+    "FileSize": 1649,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:56:09.2637222+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\Mon prems\\.git\\hooks\\pre-merge-commit.sample",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Sauvegarde\\.git\\hooks\\pre-merge-commit.sample",
+    "FileSize": 416,
+    "TransferTimeMs": 0
+  },
+  {
+    "Timestamp": "2026-04-21T10:56:09.2689322+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\Mon prems\\.git\\hooks\\pre-push.sample",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Sauvegarde\\.git\\hooks\\pre-push.sample",
+    "FileSize": 1374,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:56:09.2737724+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\Mon prems\\.git\\hooks\\pre-rebase.sample",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Sauvegarde\\.git\\hooks\\pre-rebase.sample",
+    "FileSize": 4898,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:56:09.2792436+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\Mon prems\\.git\\hooks\\pre-receive.sample",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Sauvegarde\\.git\\hooks\\pre-receive.sample",
+    "FileSize": 544,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:56:09.2843272+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\Mon prems\\.git\\hooks\\prepare-commit-msg.sample",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Sauvegarde\\.git\\hooks\\prepare-commit-msg.sample",
+    "FileSize": 1492,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:56:09.2904903+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\Mon prems\\.git\\hooks\\push-to-checkout.sample",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Sauvegarde\\.git\\hooks\\push-to-checkout.sample",
+    "FileSize": 2783,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:56:09.2963906+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\Mon prems\\.git\\hooks\\sendemail-validate.sample",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Sauvegarde\\.git\\hooks\\sendemail-validate.sample",
+    "FileSize": 2308,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:56:09.3036208+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\Mon prems\\.git\\hooks\\update.sample",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Sauvegarde\\.git\\hooks\\update.sample",
+    "FileSize": 3650,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:56:09.3130648+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\Mon prems\\.git\\info\\exclude",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Sauvegarde\\.git\\info\\exclude",
+    "FileSize": 240,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:56:09.3185425+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\Mon prems\\.git\\logs\\HEAD",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Sauvegarde\\.git\\logs\\HEAD",
+    "FileSize": 182,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:56:09.324951+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\Mon prems\\.git\\objects\\1a\\cc7ce9b02a355b0cc2ab7e3db97b289999fbb7",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Sauvegarde\\.git\\objects\\1a\\cc7ce9b02a355b0cc2ab7e3db97b289999fbb7",
+    "FileSize": 54,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:56:09.3308559+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\Mon prems\\.git\\objects\\2f\\0a1205f6757f9505516d5ce35ecb0e807112c2",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Sauvegarde\\.git\\objects\\2f\\0a1205f6757f9505516d5ce35ecb0e807112c2",
+    "FileSize": 33,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:56:09.338718+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\Mon prems\\.git\\objects\\4b\\825dc642cb6eb9a060e54bf8d69288fbee4904",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Sauvegarde\\.git\\objects\\4b\\825dc642cb6eb9a060e54bf8d69288fbee4904",
+    "FileSize": 15,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:56:09.3496712+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\Mon prems\\.git\\objects\\87\\9c1030de6880a81d42840bb07e0379618d7da6",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Sauvegarde\\.git\\objects\\87\\9c1030de6880a81d42840bb07e0379618d7da6",
+    "FileSize": 140,
+    "TransferTimeMs": 2
+  },
+  {
+    "Timestamp": "2026-04-21T10:56:09.3567591+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\Mon prems\\.git\\refs\\heads\\master",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Sauvegarde\\.git\\refs\\heads\\master",
+    "FileSize": 41,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:56:09.3638835+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\Mon prems\\.git\\logs\\refs\\heads\\master",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Sauvegarde\\.git\\logs\\refs\\heads\\master",
+    "FileSize": 182,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:56:09.3840312+02:00",
+    "BackupName": "astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Apprenez \u00E0 programmer en Python - \u00E9dition 2 (Vincent Le Goff) (Z-Library).pdf",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Sauvegarde\\Apprenez \u00E0 programmer en Python - \u00E9dition 2 (Vincent Le Goff) (Z-Library).pdf",
+    "FileSize": 4653964,
+    "TransferTimeMs": 7
+  },
+  {
+    "Timestamp": "2026-04-21T10:56:09.3903323+02:00",
+    "BackupName": "astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\2024 2.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Sauvegarde\\Python\\2024 2.py",
+    "FileSize": 367,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:56:09.3964671+02:00",
+    "BackupName": "astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\2024.3.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Sauvegarde\\Python\\2024.3.py",
+    "FileSize": 420,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:56:09.4033559+02:00",
+    "BackupName": "astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\2025.1.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Sauvegarde\\Python\\2025.1.py",
+    "FileSize": 1111,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:56:09.4119687+02:00",
+    "BackupName": "astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\2025.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Sauvegarde\\Python\\2025.py",
+    "FileSize": 734,
+    "TransferTimeMs": 3
+  },
+  {
+    "Timestamp": "2026-04-21T10:56:09.4178648+02:00",
+    "BackupName": "astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\biscuit.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Sauvegarde\\Python\\biscuit.py",
+    "FileSize": 101,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:56:09.4249386+02:00",
+    "BackupName": "astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\cami.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Sauvegarde\\Python\\cami.py",
+    "FileSize": 385,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:56:09.4300365+02:00",
+    "BackupName": "astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\coller.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Sauvegarde\\Python\\coller.py",
+    "FileSize": 215,
+    "TransferTimeMs": 0
+  },
+  {
+    "Timestamp": "2026-04-21T10:56:09.4382702+02:00",
+    "BackupName": "astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\exo1.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Sauvegarde\\Python\\exo1.py",
+    "FileSize": 97,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:56:09.4439391+02:00",
+    "BackupName": "astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\exo2.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Sauvegarde\\Python\\exo2.py",
+    "FileSize": 69,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:56:09.4492113+02:00",
+    "BackupName": "astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\exo3.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Sauvegarde\\Python\\exo3.py",
+    "FileSize": 251,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:56:09.4572675+02:00",
+    "BackupName": "astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\exo4.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Sauvegarde\\Python\\exo4.py",
+    "FileSize": 180,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:56:09.4631894+02:00",
+    "BackupName": "astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\hey.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Sauvegarde\\Python\\hey.py",
+    "FileSize": 379,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:56:09.4679481+02:00",
+    "BackupName": "astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\holla.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Sauvegarde\\Python\\holla.py",
+    "FileSize": 1297,
+    "TransferTimeMs": 0
+  },
+  {
+    "Timestamp": "2026-04-21T10:56:09.4735878+02:00",
+    "BackupName": "astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\IDLE (Python 3.9 64-bit).lnk",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Sauvegarde\\Python\\IDLE (Python 3.9 64-bit).lnk",
+    "FileSize": 2697,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:56:09.4796551+02:00",
+    "BackupName": "astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\jour.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Sauvegarde\\Python\\jour.py",
+    "FileSize": 130,
+    "TransferTimeMs": 0
+  },
+  {
+    "Timestamp": "2026-04-21T10:56:09.4861532+02:00",
+    "BackupName": "astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\kid.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Sauvegarde\\Python\\kid.py",
+    "FileSize": 205,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:56:09.4935024+02:00",
+    "BackupName": "astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\mois.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Sauvegarde\\Python\\mois.py",
+    "FileSize": 411,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:56:09.4998116+02:00",
+    "BackupName": "astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\projet 2024.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Sauvegarde\\Python\\projet 2024.py",
+    "FileSize": 1150,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:56:09.5064265+02:00",
+    "BackupName": "astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\projet 3.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Sauvegarde\\Python\\projet 3.py",
+    "FileSize": 1212,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:56:09.5143405+02:00",
+    "BackupName": "astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\result cami.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Sauvegarde\\Python\\result cami.py",
+    "FileSize": 592,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:56:09.5240947+02:00",
+    "BackupName": "astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\test 1.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Sauvegarde\\Python\\test 1.py",
+    "FileSize": 43,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:56:09.5348997+02:00",
+    "BackupName": "astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\test 2.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Sauvegarde\\Python\\test 2.py",
+    "FileSize": 51,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:56:09.5903932+02:00",
+    "BackupName": "astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\tp 1.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Sauvegarde\\Python\\tp 1.py",
+    "FileSize": 367,
+    "TransferTimeMs": 4
+  },
+  {
+    "Timestamp": "2026-04-21T10:56:09.602827+02:00",
+    "BackupName": "astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\tp2.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Sauvegarde\\Python\\tp2.py",
+    "FileSize": 567,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:56:09.6141404+02:00",
+    "BackupName": "astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\TP3.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Sauvegarde\\Python\\TP3.py",
+    "FileSize": 1428,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:56:09.6195673+02:00",
+    "BackupName": "astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\tp4.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Sauvegarde\\Python\\tp4.py",
+    "FileSize": 2156,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:56:09.6254532+02:00",
+    "BackupName": "astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\tp5.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Sauvegarde\\Python\\tp5.py",
+    "FileSize": 1844,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:56:09.6305027+02:00",
+    "BackupName": "astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Python\\xoxo.py",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Sauvegarde\\Python\\xoxo.py",
+    "FileSize": 344,
+    "TransferTimeMs": 0
+  },
+  {
+    "Timestamp": "2026-04-21T10:56:09.6363417+02:00",
+    "BackupName": "astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Word \u002B Excel\\Excel.pdf",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Sauvegarde\\Word \u002B Excel\\Excel.pdf",
+    "FileSize": 397454,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:56:09.6479811+02:00",
+    "BackupName": "astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Word \u002B Excel\\Formation Excel.pdf",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Sauvegarde\\Word \u002B Excel\\Formation Excel.pdf",
+    "FileSize": 3546603,
+    "TransferTimeMs": 6
+  },
+  {
+    "Timestamp": "2026-04-21T10:56:09.6576417+02:00",
+    "BackupName": "astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Word \u002B Excel\\Formation Word.pdf",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Sauvegarde\\Word \u002B Excel\\Formation Word.pdf",
+    "FileSize": 2215014,
+    "TransferTimeMs": 4
+  },
+  {
+    "Timestamp": "2026-04-21T10:56:09.6655413+02:00",
+    "BackupName": "astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Word \u002B Excel\\TP Word.pdf",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Sauvegarde\\Word \u002B Excel\\TP Word.pdf",
+    "FileSize": 152321,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T10:56:09.6735007+02:00",
+    "BackupName": "astride",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\sauve2\\Word \u002B Excel\\Word.pdf",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Sauvegarde\\Word \u002B Excel\\Word.pdf",
+    "FileSize": 368591,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T11:18:14.1257009+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\SAUV1\\Anelka MAPA KOLLA..pdf",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Sauvegarde\\Anelka MAPA KOLLA..pdf",
+    "FileSize": 81237,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T11:18:14.1423537+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\SAUV1\\InventaireCellflex.xlsx",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Sauvegarde\\InventaireCellflex.xlsx",
+    "FileSize": 13280,
+    "TransferTimeMs": 0
+  },
+  {
+    "Timestamp": "2026-04-21T11:18:14.1510229+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\SAUV1\\\uD83C\uDF1F Explication simple du projet.docx",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Sauvegarde\\\uD83C\uDF1F Explication simple du projet.docx",
+    "FileSize": 17329,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T11:18:14.168712+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\SAUV1\\test\\arret.filtre.pcap",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Sauvegarde\\test\\arret.filtre.pcap",
+    "FileSize": 21000149,
+    "TransferTimeMs": 13
+  },
+  {
+    "Timestamp": "2026-04-21T11:18:14.1888136+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\SAUV1\\test\\arret.pcap",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Sauvegarde\\test\\arret.pcap",
+    "FileSize": 21000149,
+    "TransferTimeMs": 16
+  },
+  {
+    "Timestamp": "2026-04-21T11:21:03.2668018+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\SAUV1\\Anelka MAPA KOLLA..pdf",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Sauvegarde\\Anelka MAPA KOLLA..pdf",
+    "FileSize": 81237,
+    "TransferTimeMs": 1
+  },
+  {
+    "Timestamp": "2026-04-21T11:21:13.4748434+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\SAUV1\\Cell4.0.pcap",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Sauvegarde\\Cell4.0.pcap",
+    "FileSize": 5647038757,
+    "TransferTimeMs": 10195
+  },
+  {
+    "Timestamp": "2026-04-21T11:21:13.4988222+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\SAUV1\\InventaireCellflex.xlsx",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Sauvegarde\\InventaireCellflex.xlsx",
+    "FileSize": 13280,
+    "TransferTimeMs": 3
+  },
+  {
+    "Timestamp": "2026-04-21T11:21:13.5108307+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\SAUV1\\\uD83C\uDF1F Explication simple du projet.docx",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Sauvegarde\\\uD83C\uDF1F Explication simple du projet.docx",
+    "FileSize": 17329,
+    "TransferTimeMs": 3
+  },
+  {
+    "Timestamp": "2026-04-21T11:21:13.5378423+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\SAUV1\\test\\arret.filtre.pcap",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Sauvegarde\\test\\arret.filtre.pcap",
+    "FileSize": 21000149,
+    "TransferTimeMs": 14
+  },
+  {
+    "Timestamp": "2026-04-21T11:21:13.6153643+02:00",
+    "BackupName": "luc",
+    "SourceFile": "C:\\Users\\HP\\Desktop\\SAUV1\\test\\arret.pcap",
+    "TargetFile": "C:\\Users\\HP\\Desktop\\Sauvegarde\\test\\arret.pcap",
+    "FileSize": 21000149,
+    "TransferTimeMs": 71
+  }
+]

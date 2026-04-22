@@ -1,0 +1,40 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="01_CoreAndModel\**" />
+    <Compile Remove="02_Execution\**" />
+    <Compile Remove="03_UI_and_Log\**" />
+    <EmbeddedResource Remove="01_CoreAndModel\**" />
+    <EmbeddedResource Remove="02_Execution\**" />
+    <EmbeddedResource Remove="03_UI_and_Log\**" />
+    <None Remove="01_CoreAndModel\**" />
+    <None Remove="02_Execution\**" />
+    <None Remove="03_UI_and_Log\**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Remove="Resources\en.json" />
+    <None Remove="Resources\fr.json" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="Resources\en.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\fr.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\EasyLog\EasyLog.csproj" />
+  </ItemGroup>
+
+</Project>
